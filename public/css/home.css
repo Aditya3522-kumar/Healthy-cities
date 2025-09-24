@@ -1,0 +1,84 @@
+/*
+ * Google Fonts - Inter
+ */
+ @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&display=swap');
+
+ :root {
+   --background-color: #0f172a; /* Slate 900 */
+   --card-background: #1e293b; /* Slate 800 */
+   --text-color: #f1f5f9; /* Slate 100 */
+   --button-color-primary: #3b82f6; /* Blue 500 */
+   --button-color-hover: #2563eb; /* Blue 600 */
+ }
+ 
+ body {
+   font-family: 'Inter', sans-serif;
+   background-color: var(--background-color);
+   color: var(--text-color);
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   min-height: 100vh;
+   margin: 0;
+   padding: 2rem;
+   box-sizing: border-box;
+ }
+ 
+ .container {
+   background-color: var(--card-background);
+   border-radius: 1rem;
+   padding: 3rem 2rem;
+   text-align: center;
+   width: 100%;
+   max-width: 600px;
+   box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+ }
+ 
+ h1 {
+   font-weight: 700;
+   font-size: 2.25rem;
+   margin-bottom: 2rem;
+   text-transform: uppercase;
+   letter-spacing: 0.05em;
+   color: #c9e9fe; /* A slightly different blue for the heading */
+ }
+ 
+ .button-group {
+   display: flex;
+   flex-direction: column;
+   gap: 1.5rem;
+   margin-top: 2rem;
+ }
+ 
+ .button {
+   display: inline-block;
+   background-color: var(--button-color-primary);
+   color: #ffffff;
+   padding: 1rem 2rem;
+   border-radius: 0.5rem;
+   text-decoration: none;
+   font-weight: 700;
+   font-size: 1.1rem;
+   transition: background-color 0.3s ease, transform 0.1s ease, box-shadow 0.3s ease;
+   box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+ }
+ 
+ .button:hover {
+   background-color: var(--button-color-hover);
+   transform: translateY(-2px);
+   box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+ }
+ 
+ .button:active {
+   transform: translateY(0);
+   box-shadow: none;
+ }
+ 
+ /* Responsive design for larger screens */
+ @media (min-width: 768px) {
+   .button-group {
+     flex-direction: row;
+     justify-content: center;
+   }
+ }
+ 

@@ -1,0 +1,40 @@
+/* Full container (sidebar + map side by side) */
+.container {
+    display: flex;
+    height: 100vh; /* full height of screen */
+  }
+  
+  /* Sidebar styling */
+  .sidebar {
+    width: 300px;            /* fixed width for sidebar */
+    background: #ffffff;     /* clean background */
+    padding: 12px;
+    border-right: 1px solid #ccc;
+    overflow: hidden;        /* hide overflow except the list */
+  }
+  
+  /* Hotspot list inside sidebar */
+  #hotspot-list {
+    max-height: 300px;       /* show ~6-7 items before scroll */
+    overflow-y: auto;        /* scroll enabled */
+    padding: 0;
+    margin: 0;
+    list-style: none;
+  }
+  
+  #hotspot-list li {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+    cursor: pointer;
+  }
+  
+  #hotspot-list li:hover {
+    background-color: #f7f7f7;
+  }
+  
+  /* Map takes the rest of the screen */
+  #map {
+    flex: 1;                 /* take remaining width */
+    height: 100vh;           /* full height */
+  }
+  

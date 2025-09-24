@@ -1,0 +1,8 @@
+{
+    "sites": [
+      { "id": 1, "name": "Bhalswa Dump Yard", "lat": 28.740, "lon": 77.130, "tag": "landfill" },
+      { "id": 2, "name": "Okhla Landfill", "lat": 28.550, "lon": 77.270, "tag": "landfill" },
+      { "id": 3, "name": "Local Collection Point - Nangloi", "lat": 28.670, "lon": 77.050, "tag":"collection" }
+    ]
+  }
+  

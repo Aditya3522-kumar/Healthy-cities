@@ -1,0 +1,70 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Healthy Cities — <%= city %></title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+  <link rel="stylesheet" href="/css/style.css" />
+  
+  <style>
+    /* minimal quick styles */
+    #map { height: 78vh; width: 100%; }
+    .metric { font-size: 1.2rem; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <nav class="navbar navbar-dark bg-dark">
+    <div class="container-fluid">
+      <span class="navbar-brand mb-0 h1">Healthy Cities — <%= city %></span>
+      <div class="text-white">Prototype (EJS + Express)</div>
+    </div>
+  </nav>
+
+  <div class="container-fluid p-3">
+    <div class="row">
+      <div class="col-md-3">
+        <div class="card mb-3">
+          <div class="card-body">
+            <h5 class="card-title">Air Quality (PM2.5)</h5>
+            <div id="aqi-value" class="metric">Loading...</div>
+            <div id="aqi-details" class="text-muted small"></div>
+          </div>
+        </div>
+
+        <div class="card mb-3">
+          <div class="card-body">
+            <h5 class="card-title">Greenery (NDVI)</h5>
+            <div id="greenery-value" class="metric">Loading...</div>
+            <div id="greenery-details" class="text-muted small"></div>
+          </div>
+        </div>
+
+        <div class="card mb-3">
+          <div class="card-body">
+            <h5 class="card-title">Waste Hotspots</h5>
+            <ul id="waste-list" class="list-group list-group-flush">
+              <li class="list-group-item">Loading...</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-body">
+            <button id="refreshBtn" class="btn btn-primary btn-sm">Refresh Data</button>
+            <small class="text-muted d-block mt-2">Data live from APIs with mock fallback.</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-9">
+        <div id="map"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <script src="/js/main.js"></script>
+</body>
+</html>
